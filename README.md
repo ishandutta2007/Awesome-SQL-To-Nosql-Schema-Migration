@@ -104,6 +104,19 @@ The **SQL-to-NoSQL Migration & CDC** market is estimated at **$8.2B (2024)** gro
 > **Note**: Some projects (Kafka Connect, Flink CDC) are sub-projects of larger repos; star counts reflect parent repo.
 
 
+## Support ☕
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained. Thank you! 🙏
+
+---
+
 ## How to Contribute 🤝
 
 1. Fork the repository
@@ -118,4 +131,5 @@ This list is curated for informational purposes. Pricing, features, and company 
 
 ## Star History 📈
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&type=Date)](https://star-history.com/#ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration&type=date&legend=top-left)
