@@ -12,7 +12,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration?style=flat-square&logo=github&color=gold" alt="GitHub Stars" />
+<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" />
 <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration?style=flat-square&logo=github&color=blue" alt="GitHub Forks" />
 <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration?style=flat-square&logo=github&color=green" alt="Last Commit" />
 <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-SQL-To-Nosql-Schema-Migration?style=flat-square&color=orange" alt="License" />
@@ -67,7 +67,7 @@ The **SQL-to-NoSQL Migration & CDC** market is estimated at **$8.2B (2024)** gro
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Debezium](https://github.com/debezium/debezium)** | [![GitHub Repo stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers) | Industry-standard distributed open-source Change Data Capture (CDC) platform capturing row-level changes from PostgreSQL, MySQL, Oracle, and SQL Server as structured JSON/Avro events for NoSQL sinks. 🔄 |
 | **[Airbyte (Open Source)](https://github.com/airbytehq/airbyte)** | [![GitHub Repo stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers) | Leading open-source ELT data integration platform supporting CDC replication from PostgreSQL/MySQL/MSSQL into MongoDB, Elasticsearch, Qdrant, and DynamoDB. 🔌 |
@@ -92,7 +92,7 @@ The **SQL-to-NoSQL Migration & CDC** market is estimated at **$8.2B (2024)** gro
 
 ### Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Apache Spark](https://github.com/apache/spark)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers) | Large-scale distributed ETL jobs joining billion-row relational tables into nested Parquet/JSON structures for NoSQL bulk loading. ⚡ |
 | **[DuckDB](https://github.com/duckdb/duckdb)** | [![GitHub Repo stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers) | Ultra-fast local SQL transformations using `struct_pack` and `list` functions to reshape flat CSV/SQL tables into nested JSON documents. 🦆 |
@@ -100,8 +100,8 @@ The **SQL-to-NoSQL Migration & CDC** market is estimated at **$8.2B (2024)** gro
 | **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers) | Exposing relational databases as nested JSON/GraphQL graphs during gradual strangler-fig migrations to NoSQL. 🔗 |
 | **[n8n](https://github.com/n8n-io/n8n)** | [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | Low-code event-driven workflows syncing incremental SQL table updates into MongoDB, Firebase, Redis, or Qdrant. 🔧 |
 
-> **Sorting**: By GitHub stars (descending). Star counts are dynamic — badges link to live stargazers pages.
-> **Note**: Some projects (Kafka Connect, Flink CDC) are sub-projects of larger repos; star counts reflect parent repo.
+> **Sorting**: By GitHub_Stars (descending). Stars_Counts are dynamic — badges link to live stargazers pages.
+> **Note**: Some projects (Kafka Connect, Flink CDC) are sub-projects of larger repos; Stars_Counts reflect parent repo.
 
 
 ## Support ☕
